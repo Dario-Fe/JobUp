@@ -1,9 +1,27 @@
 {
-  "aggiornato": "03/12/2026 07:11",
+  "aggiornato": "03/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 58,
+  "totale": 57,
   "annunci": [
+    {
+      "id": 6703,
+      "numAnnuncio": "20266703",
+      "titolo": "Installatore Audiovisivi E Telecomunicazioni",
+      "azienda": "Omegna",
+      "comune": "Casale Corte Cerro",
+      "provincia": "Verbano Cusio Ossola",
+      "cpi": "Omegna",
+      "contratto": "Apprendistato",
+      "profilo": "Installatori E Riparatori Di Apparati Di Telecomunicazione",
+      "qualifica": "PERSONALE ADDETTO ALL'INSTALLAZIONE DI APPARATI PER TELECOMUNICAZIONI E AUDIOVISIVI",
+      "categoria": "Offerta ordinaria",
+      "stato": "Preso in carico",
+      "dataScadenza": "03/12/2026",
+      "dataPubblicazione": "03/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9168344437657,8.41502279162792&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6703"
+    },
     {
       "id": 6022,
       "numAnnuncio": "20266022",
@@ -563,24 +581,6 @@
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7044"
     },
     {
-      "id": 6703,
-      "numAnnuncio": "20266703",
-      "titolo": "Installatore Audiovisivi E Telecomunicazioni",
-      "azienda": "Omegna",
-      "comune": "Casale Corte Cerro",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Apprendistato",
-      "profilo": "Installatori E Riparatori Di Apparati Di Telecomunicazione",
-      "qualifica": "PERSONALE ADDETTO ALL'INSTALLAZIONE DI APPARATI PER TELECOMUNICAZIONI E AUDIOVISIVI",
-      "categoria": "Offerta ordinaria",
-      "stato": "Condiviso",
-      "dataScadenza": "03/12/2026",
-      "dataPubblicazione": "17/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9168344437657,8.41502279162792&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6703"
-    },
-    {
       "id": 6263,
       "numAnnuncio": "20266263",
       "titolo": "Installatore Fotovoltaico",
@@ -795,24 +795,6 @@
       "dataPubblicazione": "03/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.0056190210535,8.26857695159403&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=4434"
-    },
-    {
-      "id": 6673,
-      "numAnnuncio": "20266673",
-      "titolo": "Addetti/E Vendita Settore Gdo",
-      "azienda": "Manpower Group Srl",
-      "comune": "Gravellona Toce",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Manpower Group Srl",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Commessi Delle Vendite Al Minuto",
-      "qualifica": "ADDETTI/E VENDITA SETTORE GDO",
-      "categoria": "Offerta ordinaria",
-      "stato": "Validato",
-      "dataScadenza": "02/12/2026",
-      "dataPubblicazione": "02/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9275867018519,8.43145830578561&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6673"
     },
     {
       "id": 6427,
