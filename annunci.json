@@ -1,9 +1,27 @@
 {
-  "aggiornato": "03/12/2026 10:30",
+  "aggiornato": "03/12/2026 17:30",
   "comune": "Verbania",
   "distanzaKm": 30,
   "totale": 57,
   "annunci": [
+    {
+      "id": 7372,
+      "numAnnuncio": "20267372",
+      "titolo": "Assistente Di Magazzino - Art.1 L.68/99",
+      "azienda": "Borgomanero",
+      "comune": "Invorio",
+      "provincia": "Novara",
+      "cpi": "Borgomanero",
+      "contratto": "Lavoro A Tempo Determinato",
+      "profilo": "Addetti Alla Gestione Dei Magazzini E Professioni Assimilate",
+      "qualifica": "ASSISTENTE DI MAGAZZINO - ART.1 L.68/99",
+      "categoria": "Collocamento mirato – Art. 1 L.68/99",
+      "stato": "Preso in carico",
+      "dataScadenza": "02/01/2027",
+      "dataPubblicazione": "03/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.755905194473,8.48679966608119&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7372"
+    },
     {
       "id": 6703,
       "numAnnuncio": "20266703",
@@ -75,24 +93,6 @@
       "dataPubblicazione": "02/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.6988285528268,8.46297993691046&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7329"
-    },
-    {
-      "id": 6830,
-      "numAnnuncio": "20266830",
-      "titolo": "Muratore",
-      "azienda": "Borgomanero",
-      "comune": "Bogogno",
-      "provincia": "Novara",
-      "cpi": "Borgomanero",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Muratori In Pietra E Mattoni",
-      "qualifica": "RICHIESTA FIGURA DI MURATORE",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "10/12/2026",
-      "dataPubblicazione": "01/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.667156747351,8.53445258673118&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6830"
     },
     {
       "id": 7223,
