@@ -1,8 +1,8 @@
 {
-  "aggiornato": "03/12/2026 18:07",
+  "aggiornato": "04/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 57,
+  "totale": 55,
   "annunci": [
     {
       "id": 7372,
@@ -21,24 +21,6 @@
       "dataPubblicazione": "03/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.755905194473,8.48679966608119&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7372"
-    },
-    {
-      "id": 6703,
-      "numAnnuncio": "20266703",
-      "titolo": "Installatore Audiovisivi E Telecomunicazioni",
-      "azienda": "Omegna",
-      "comune": "Casale Corte Cerro",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Apprendistato",
-      "profilo": "Installatori E Riparatori Di Apparati Di Telecomunicazione",
-      "qualifica": "PERSONALE ADDETTO ALL'INSTALLAZIONE DI APPARATI PER TELECOMUNICAZIONI E AUDIOVISIVI",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "03/12/2026",
-      "dataPubblicazione": "03/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9168344437657,8.41502279162792&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6703"
     },
     {
       "id": 6022,
@@ -777,24 +759,6 @@
       "dataPubblicazione": "05/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.7264394845218,8.32787398668144&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6777"
-    },
-    {
-      "id": 4434,
-      "numAnnuncio": "20264434",
-      "titolo": "Operaio/A - Art. 1 Legge 68/99",
-      "azienda": "Omegna",
-      "comune": "Pieve Vergonte",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Conduttori Di Macchine Per La Trafila Di Metalli",
-      "qualifica": "OFFERTA RISERVATA AGLI ISCRITTI DEL COLLOCAMENTO MIRATO LEGGE 68/99 ART. 1 PERSONE CON DISABILITA' - INDUSTRIA CERCA UN/A OPERAIO/A ADDETTO/A ALLA ESTRUSIONE E TRAFILATURA DI SEMILAVORATI DI RAME",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "03/12/2026",
-      "dataPubblicazione": "03/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.0056190210535,8.26857695159403&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=4434"
     },
     {
       "id": 6427,
