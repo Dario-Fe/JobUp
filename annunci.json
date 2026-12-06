@@ -1,8 +1,8 @@
 {
-  "aggiornato": "05/12/2026 23:07",
+  "aggiornato": "06/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 54,
+  "totale": 53,
   "annunci": [
     {
       "id": 6986,
@@ -723,24 +723,6 @@
       "dataPubblicazione": "09/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.0027994064425,8.3294459959254&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6763"
-    },
-    {
-      "id": 6777,
-      "numAnnuncio": "20266777",
-      "titolo": "Art. 1 L.68/99 Addetto/A Reception E Front Office",
-      "azienda": "Borgosesia",
-      "comune": "Valduggia",
-      "provincia": "Vercelli",
-      "cpi": "Borgosesia",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti All'Accoglienza E All'Informazione Nelle Imprese E Negli Enti Pubblici",
-      "qualifica": "ADDETTO/A ALLA RECEPTION E AL FRONT OFFICE",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "05/12/2026",
-      "dataPubblicazione": "05/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.7264394845218,8.32787398668144&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6777"
     },
     {
       "id": 6427,
