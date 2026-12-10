@@ -1,9 +1,27 @@
 {
-  "aggiornato": "10/12/2026 10:30",
+  "aggiornato": "10/12/2026 17:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 56,
+  "totale": 55,
   "annunci": [
+    {
+      "id": 7438,
+      "numAnnuncio": "20267438",
+      "titolo": "Tirocinante Pizzaiolo",
+      "azienda": "Omegna",
+      "comune": "Anzola D'Ossola",
+      "provincia": "Verbano Cusio Ossola",
+      "cpi": "Omegna",
+      "contratto": "Tirocinio",
+      "profilo": "Cuochi In Alberghi E Ristoranti",
+      "qualifica": "TIROCINANTE PIZZAIOLO",
+      "categoria": "Offerta ordinaria",
+      "stato": "Preso in carico",
+      "dataScadenza": "09/01/2027",
+      "dataPubblicazione": "10/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9897606857636,8.34610543743776&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7438"
+    },
     {
       "id": 7409,
       "numAnnuncio": "20267409",
@@ -185,24 +203,6 @@
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7039"
     },
     {
-      "id": 6556,
-      "numAnnuncio": "20266556",
-      "titolo": "Addetto/A Amministrazione Del Personale E Paghe",
-      "azienda": "Omegna",
-      "comune": "Verbania",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti Alle Buste Paga",
-      "qualifica": "CENTRO PER L'IMPIEGO DI OMEGNA RICERCA PER COOPERATIVA SOCIALE CON SEDE A VERBANIA, UN/A ADDETTO ALL’AMMINISTRAZIONE DEL PERSONALE – UFFICIO PAGHE.",
-      "categoria": "Offerta ordinaria",
-      "stato": "Condiviso",
-      "dataScadenza": "23/12/2026",
-      "dataPubblicazione": "04/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6556"
-    },
-    {
       "id": 7372,
       "numAnnuncio": "20267372",
       "titolo": "Assistente Di Magazzino - Art.1 L.68/99",
@@ -363,24 +363,6 @@
       "dataPubblicazione": "26/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9567617433921,8.5205119710068&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7234"
-    },
-    {
-      "id": 7228,
-      "numAnnuncio": "20267228",
-      "titolo": "Magazziniere - Art.1 L.68/99",
-      "azienda": "Borgomanero",
-      "comune": "Briga Novarese",
-      "provincia": "Novara",
-      "cpi": "Borgomanero",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti Alla Gestione Dei Magazzini E Professioni Assimilate",
-      "qualifica": "MAGAZZINIERE - ART.1 L.68/99",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "26/12/2026",
-      "dataPubblicazione": "26/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.7314076837109,8.45154316072374&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7228"
     },
     {
       "id": 6956,
