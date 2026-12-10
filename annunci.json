@@ -1,8 +1,8 @@
 {
-  "aggiornato": "10/12/2026 06:27",
+  "aggiornato": "10/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 57,
+  "totale": 56,
   "annunci": [
     {
       "id": 7409,
@@ -759,24 +759,6 @@
       "dataPubblicazione": "12/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6899"
-    },
-    {
-      "id": 5059,
-      "numAnnuncio": "20265059",
-      "titolo": "Operaio Edile",
-      "azienda": "Borgosesia",
-      "comune": "Varallo",
-      "provincia": "Vercelli",
-      "cpi": "Borgosesia",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Manovali E Personale Non Qualificato Dell’Edilizia Civile E Professioni Assimilate",
-      "qualifica": "OPERAIO EDILE",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "09/12/2026",
-      "dataPubblicazione": "09/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.8140474006475,8.25647098297577&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=5059"
     },
     {
       "id": 6763,
