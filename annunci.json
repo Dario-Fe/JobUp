@@ -1,8 +1,8 @@
 {
-  "aggiornato": "13/12/2026 06:48",
+  "aggiornato": "13/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 55,
+  "totale": 52,
   "annunci": [
     {
       "id": 6956,
@@ -455,24 +455,6 @@
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7170"
     },
     {
-      "id": 6936,
-      "numAnnuncio": "20266936",
-      "titolo": "Impiegato Ufficio Tecnico- Geometra",
-      "azienda": "Omegna",
-      "comune": "Baveno",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Tecnici Delle Costruzioni Civili E Professioni Assimilate",
-      "qualifica": "IMPIEGATO/A UFFICIO TECNICO",
-      "categoria": "Offerta ordinaria",
-      "stato": "Condiviso",
-      "dataScadenza": "12/12/2026",
-      "dataPubblicazione": "23/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9089366662597,8.50493841871763&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6936"
-    },
-    {
       "id": 7109,
       "numAnnuncio": "20267109",
       "titolo": "Ricerca Geometra",
@@ -705,42 +687,6 @@
       "dataPubblicazione": "16/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.0677841279159,8.26017424759947&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6980"
-    },
-    {
-      "id": 6934,
-      "numAnnuncio": "20266934",
-      "titolo": "Camerieri Di Bar",
-      "azienda": "Omegna",
-      "comune": "Villadossola",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Baristi E Professioni Assimilate",
-      "qualifica": "BARISTA/CAMERIERE/A",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "12/12/2026",
-      "dataPubblicazione": "12/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.0677841279159,8.26017424759947&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6934"
-    },
-    {
-      "id": 6899,
-      "numAnnuncio": "20266899",
-      "titolo": "Impiegato Amministrativo",
-      "azienda": "Fgm Italpack S.R.L.",
-      "comune": "Verbania",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Addetti Agli Affari Generali",
-      "qualifica": "IMPIEGATO AMMINISTRATIVO",
-      "categoria": "Offerta ordinaria",
-      "stato": "Validato",
-      "dataScadenza": "12/12/2026",
-      "dataPubblicazione": "12/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6899"
     },
     {
       "id": 6763,
