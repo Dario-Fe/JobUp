@@ -1,9 +1,27 @@
 {
-  "aggiornato": "14/12/2026 06:24",
+  "aggiornato": "14/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
   "totale": 52,
   "annunci": [
+    {
+      "id": 7487,
+      "numAnnuncio": "20267487",
+      "titolo": "Addetto/A Mensa",
+      "azienda": "Omegna",
+      "comune": "Domodossola",
+      "provincia": "Verbano Cusio Ossola",
+      "cpi": "Omegna",
+      "contratto": "Lavoro A Tempo Determinato",
+      "profilo": "Addetti Alla Preparazione E Alla Cottura Di Cibi In Imprese Per La Ristorazione Collettiva",
+      "qualifica": "ADDETTO/A MENSA",
+      "categoria": "Offerta ordinaria",
+      "stato": "Preso in carico",
+      "dataScadenza": "13/01/2027",
+      "dataPubblicazione": "14/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.1153248415716,8.29203801775568&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7487"
+    },
     {
       "id": 6956,
       "numAnnuncio": "20266956",
@@ -363,24 +381,6 @@
       "dataPubblicazione": "01/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.7090945966706,8.52047424132164&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6469"
-    },
-    {
-      "id": 2888,
-      "numAnnuncio": "20262888",
-      "titolo": "Addetta/O Segreteria - Art. 1 Legge 68/99",
-      "azienda": "Omegna",
-      "comune": "Gravellona Toce",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti A Funzioni Di Segreteria",
-      "qualifica": "OFFERTA RISERVATA AGLI ISCRITTI DEL COLLOCAMENTO MIRATO LEGGE 68/99 ART. 1 PERSONE CON DISABILITA' - AZIENDA CHE SI OCCUPA DI COMMERCIO PRODOTTI ALIMENTARI CERCA UN/A ADDETTO/A ALLA SEGRETERIA DA INSERIRE NEL PROPRIO ORGANICO",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "31/12/2026",
-      "dataPubblicazione": "01/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9275867018519,8.43145830578561&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=2888"
     },
     {
       "id": 7264,
