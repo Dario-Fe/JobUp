@@ -1,9 +1,27 @@
 {
-  "aggiornato": "17/12/2026 13:21",
+  "aggiornato": "17/12/2026 17:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 50,
+  "totale": 49,
   "annunci": [
+    {
+      "id": 7567,
+      "numAnnuncio": "20267567",
+      "titolo": "Conduttore Di Macchine Utensili",
+      "azienda": "Borgomanero",
+      "comune": "Boca",
+      "provincia": "Novara",
+      "cpi": "Borgomanero",
+      "contratto": "Lavoro A Tempo Determinato",
+      "profilo": "Conduttori Di Macchine Utensili Automatiche E Semiautomatiche Industriali",
+      "qualifica": "CONDUTTORE DI MACCHINE UTENSILI",
+      "categoria": "Collocamento mirato – Art. 18 L.68/99",
+      "stato": "Preso in carico",
+      "dataScadenza": "16/01/2027",
+      "dataPubblicazione": "17/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.678333391316,8.40874210957535&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7567"
+    },
     {
       "id": 7039,
       "numAnnuncio": "20267039",
@@ -383,24 +401,6 @@
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6986"
     },
     {
-      "id": 7372,
-      "numAnnuncio": "20267372",
-      "titolo": "Assistente Di Magazzino - Art.1 L.68/99",
-      "azienda": "Borgomanero",
-      "comune": "Invorio",
-      "provincia": "Novara",
-      "cpi": "Borgomanero",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti Alla Gestione Dei Magazzini E Professioni Assimilate",
-      "qualifica": "ASSISTENTE DI MAGAZZINO - ART.1 L.68/99",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "02/01/2027",
-      "dataPubblicazione": "03/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.755905194473,8.48679966608119&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7372"
-    },
-    {
       "id": 6022,
       "numAnnuncio": "20266022",
       "titolo": "Saldatore",
@@ -507,24 +507,6 @@
       "dataPubblicazione": "26/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9567617433921,8.5205119710068&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7234"
-    },
-    {
-      "id": 7205,
-      "numAnnuncio": "20267205",
-      "titolo": "Magazziniere - Art.1 L.68/99",
-      "azienda": "Borgomanero",
-      "comune": "Miasino",
-      "provincia": "Novara",
-      "cpi": "Borgomanero",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti Alla Gestione Dei Magazzini E Professioni Assimilate",
-      "qualifica": "MAGAZZINIERE - ART.1 L.68/99",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "25/12/2026",
-      "dataPubblicazione": "25/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.8021492481686,8.43046903073836&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7205"
     },
     {
       "id": 7170,
