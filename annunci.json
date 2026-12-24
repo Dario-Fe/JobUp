@@ -1,8 +1,8 @@
 {
-  "aggiornato": "23/12/2026 21:23",
+  "aggiornato": "24/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 47,
+  "totale": 43,
   "annunci": [
     {
       "id": 4137,
@@ -75,24 +75,6 @@
       "dataPubblicazione": "23/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.799892245802,8.40529315189605&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6610"
-    },
-    {
-      "id": 5182,
-      "numAnnuncio": "20265182",
-      "titolo": "Operaio/A Edile",
-      "azienda": "Omegna",
-      "comune": "Verbania",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Manovali E Personale Non Qualificato Dell’Edilizia Civile E Professioni Assimilate",
-      "qualifica": "OPERAIO/A EDILE",
-      "categoria": "Offerta ordinaria",
-      "stato": "Condiviso",
-      "dataScadenza": "23/12/2026",
-      "dataPubblicazione": "23/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=5182"
     },
     {
       "id": 6890,
@@ -419,24 +401,6 @@
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7421"
     },
     {
-      "id": 7128,
-      "numAnnuncio": "20267128",
-      "titolo": "Pizzaiolo/A",
-      "azienda": "Omegna",
-      "comune": "Domodossola",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Cuochi In Alberghi E Ristoranti",
-      "qualifica": "CENTRO PER L'IMPIEGO DI OMEGNA CERCA PER RISTORANTE PIZZERIA DI DOMODOSSOLA UN PIZZAIOLO/A PART-TIME PER LAVORARE NEI FINE SETTIMANA",
-      "categoria": "Offerta ordinaria",
-      "stato": "Condiviso",
-      "dataScadenza": "23/12/2026",
-      "dataPubblicazione": "09/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=46.1153248415716,8.29203801775568&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7128"
-    },
-    {
       "id": 6773,
       "numAnnuncio": "20266773",
       "titolo": "Meccanico Autoriparatore",
@@ -453,24 +417,6 @@
       "dataPubblicazione": "09/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6773"
-    },
-    {
-      "id": 6986,
-      "numAnnuncio": "20266986",
-      "titolo": "Assistente Familiare H24",
-      "azienda": "Omegna",
-      "comune": "Vignone",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Addetti All'Assistenza Personale",
-      "qualifica": "ASSISTENTE FAMILIARE IN CONVIVENZA",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "23/12/2026",
-      "dataPubblicazione": "04/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9604406822639,8.56642929591287&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=6986"
     },
     {
       "id": 6022,
@@ -597,24 +543,6 @@
       "dataPubblicazione": "24/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.8756360971598,8.4089718745019&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7170"
-    },
-    {
-      "id": 7109,
-      "numAnnuncio": "20267109",
-      "titolo": "Ricerca Geometra",
-      "azienda": "Costruire Group S.R.L.",
-      "comune": "Verbania",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Tecnici Della Gestione Di Cantieri Edili",
-      "qualifica": "GEOMETRA DI CANTIERE",
-      "categoria": "Offerta ordinaria",
-      "stato": "Validato",
-      "dataScadenza": "23/12/2026",
-      "dataPubblicazione": "23/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7109"
     },
     {
       "id": 7051,
