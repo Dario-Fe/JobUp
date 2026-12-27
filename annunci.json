@@ -1,8 +1,8 @@
 {
-  "aggiornato": "26/12/2026 20:15",
+  "aggiornato": "27/12/2026 13:16",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 36,
+  "totale": 34,
   "annunci": [
     {
       "id": 7631,
@@ -507,42 +507,6 @@
       "dataPubblicazione": "30/11/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7264"
-    },
-    {
-      "id": 7234,
-      "numAnnuncio": "20267234",
-      "titolo": "Assistente Familiare A Ore",
-      "azienda": "Omegna",
-      "comune": "San Bernardino Verbano",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Indeterminato",
-      "profilo": "Addetti All'Assistenza Personale",
-      "qualifica": "ASSISTENTE FAMILIARE A ORE",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "26/12/2026",
-      "dataPubblicazione": "26/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9567617433921,8.5205119710068&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7234"
-    },
-    {
-      "id": 7228,
-      "numAnnuncio": "20267228",
-      "titolo": "Magazziniere - Art.1 L.68/99",
-      "azienda": "Borgomanero",
-      "comune": "Briga Novarese",
-      "provincia": "Novara",
-      "cpi": "Borgomanero",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti Alla Gestione Dei Magazzini E Professioni Assimilate",
-      "qualifica": "MAGAZZINIERE - ART.1 L.68/99",
-      "categoria": "Collocamento mirato – Art. 1 L.68/99",
-      "stato": "Preso in carico",
-      "dataScadenza": "26/12/2026",
-      "dataPubblicazione": "26/11/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.7314076837109,8.45154316072374&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7228"
     },
     {
       "id": 7051,
