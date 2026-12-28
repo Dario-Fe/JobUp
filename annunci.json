@@ -1,9 +1,27 @@
 {
-  "aggiornato": "28/12/2026 10:30",
+  "aggiornato": "28/12/2026 16:33",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 34,
+  "totale": 35,
   "annunci": [
+    {
+      "id": 7643,
+      "numAnnuncio": "20267643",
+      "titolo": "Infermiere/A",
+      "azienda": "Omegna",
+      "comune": "Ghiffa",
+      "provincia": "Verbano Cusio Ossola",
+      "cpi": "Omegna",
+      "contratto": "Lavoro A Tempo Determinato",
+      "profilo": "Professioni Sanitarie Infermieristiche",
+      "qualifica": "INFERMIERE/A",
+      "categoria": "Offerta ordinaria",
+      "stato": "Preso in carico",
+      "dataScadenza": "27/01/2027",
+      "dataPubblicazione": "28/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9563332635437,8.61714339974774&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7643"
+    },
     {
       "id": 7631,
       "numAnnuncio": "20267631",
