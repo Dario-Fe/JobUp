@@ -1,9 +1,27 @@
 {
-  "aggiornato": "28/12/2026 17:30",
+  "aggiornato": "29/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 35,
+  "totale": 36,
   "annunci": [
+    {
+      "id": 7642,
+      "numAnnuncio": "20267642",
+      "titolo": "Manutentore",
+      "azienda": "Omegna",
+      "comune": "Ghiffa",
+      "provincia": "Verbano Cusio Ossola",
+      "cpi": "Omegna",
+      "contratto": "Lavoro A Tempo Determinato",
+      "profilo": "Manovali E Personale Non Qualificato Dell’Edilizia Civile E Professioni Assimilate",
+      "qualifica": "MANUTENTORE/FACCHINO",
+      "categoria": "Offerta ordinaria",
+      "stato": "Preso in carico",
+      "dataScadenza": "28/01/2027",
+      "dataPubblicazione": "29/12/2026",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9563332635437,8.61714339974774&travelmode=driving",
+      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7642"
+    },
     {
       "id": 7643,
       "numAnnuncio": "20267643",
