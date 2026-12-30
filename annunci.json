@@ -1,8 +1,8 @@
 {
-  "aggiornato": "29/12/2026 22:41",
+  "aggiornato": "30/12/2026 10:30",
   "comune": "Verbania",
   "distanzaKm": 30,
-  "totale": 38,
+  "totale": 37,
   "annunci": [
     {
       "id": 7647,
@@ -453,24 +453,6 @@
       "dataPubblicazione": "10/12/2026",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9897606857636,8.34610543743776&travelmode=driving",
       "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7438"
-    },
-    {
-      "id": 7426,
-      "numAnnuncio": "20267426",
-      "titolo": "Assistente Familiare H24",
-      "azienda": "Omegna",
-      "comune": "Verbania",
-      "provincia": "Verbano Cusio Ossola",
-      "cpi": "Omegna",
-      "contratto": "Lavoro A Tempo Determinato",
-      "profilo": "Addetti All'Assistenza Personale",
-      "qualifica": "ASSISTENTE FAMILIATE H24",
-      "categoria": "Offerta ordinaria",
-      "stato": "Preso in carico",
-      "dataScadenza": "08/01/2027",
-      "dataPubblicazione": "09/12/2026",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=45.9214076041284,8.55109694538855&destination=45.9214076041284,8.55109694538855&travelmode=driving",
-      "urlFonte": "https://pslp.regione.piemonte.it/pslpwcl/pslpfcweb/consulta-annunci/visualizza-annuncio-profili-ric?id=7426"
     },
     {
       "id": 7421,
